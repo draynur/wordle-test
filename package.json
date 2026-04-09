@@ -1,0 +1,11 @@
+{
+  "name": "wordle-max-yellows",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node find-max-yellows.mjs"
+  },
+  "dependencies": {
+    "chalk": "^5.0.0"
+  }
+}
